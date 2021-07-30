@@ -1,12 +1,22 @@
-Welcome to the Repo-15 wiki!
-# Group - 15
-#        "Shuttle Cock Launching Device"
-## Guide - Mr. Prashant Narayankar 
+# Welcome to the Repo-15 wiki!
 
 
 
-## Team Members
-1. Akash V Dalawayi
-2. Samarth S Deshpande
-3. Pallavi Pote
-4. Akash A Belakhindi
+![SHUTTLECOCK](https://user-images.githubusercontent.com/83946717/127619641-307068c8-6a47-46a7-b995-ce625334775e.jpg)
+
+
+
+
+
+
+
+
+#  Guide - Mr. Prashant Narayankar 
+
+
+
+#  Team Members
+## 1. Akash V Dalawayi      - 1630
+## 2. Samarth S Deshpande   - 1662
+## 3. Pallavi Pote          - 1607
+## 4. Akash A Belakhindi    - 1622
